@@ -5,6 +5,8 @@ A fully private, self-hosted AI chat platform. All inference runs on your own ha
 **Features:** Multi-model LLM chat · Real-time streaming · Voice input (Whisper STT) · Voice output (Coqui TTS) · RAG over PDFs · Chat history · Web + Mobile
 
 ---
+# LocalMind DEMO 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/dae19b6e-c7b1-4025-9c97-fed65d923fc0" />
 
 ## Requirements
 
